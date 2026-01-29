@@ -1,0 +1,7 @@
+{
+    "object": "search_result",
+    "data": [],
+    "has_more": false,
+    "next_page": null,
+    "url": "/v1/payment_intents/search"
+}

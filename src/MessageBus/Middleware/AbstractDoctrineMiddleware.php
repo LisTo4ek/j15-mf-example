@@ -1,0 +1,39 @@
+<?php
+
+declare(strict_types=1);
+
+namespace App\MessageBus\Middleware;
+
+use Doctrine\ORM\EntityManagerInterface;
+use Doctrine\Persistence\ManagerRegistry;
+use Symfony\Component\Messenger\Envelope;
+use Symfony\Component\Messenger\Exception\UnrecoverableMessageHandlingException;
+use Symfony\Component\Messenger\Middleware\MiddlewareInterface;
+use Symfony\Component\Messenger\Middleware\StackInterface;
+
+abstract class AbstractDoctrineMiddleware implements MiddlewareInterface
+{
+    public function __construct(
+        private readonly ManagerRegistry $managerRegistry,
+        private readonly ?string $entityManagerName = null,
+    ) {
+    }
+
+    public function handle(Envelope $envelope, StackInterface $stack): Envelope
+    {
+        try {
+            /** @var EntityManagerInterface $entityManager */
+            $entityManager = $this->managerRegistry->getManager($this->entityManagerName);
+        } catch (\InvalidArgumentException $e) {
+            throw new UnrecoverableMessageHandlingException($e->getMessage(), 0, $e);
+        }
+
+        return $this->handleForManager($entityManager, $envelope, $stack);
+    }
+
+    abstract protected function handleForManager(
+        EntityManagerInterface $entityManager,
+        Envelope $envelope,
+        StackInterface $stack,
+    ): Envelope;
+}

@@ -1,0 +1,38 @@
+{
+    "id": "41e7604ae3c66e104039c47051287a2f",
+    "paymentType": "PA",
+    "paymentBrand": "MASTER",
+    "amount": "60.00",
+    "currency": "EUR",
+    "descriptor": "9817.1637.8081 businessclassllc test - 3D ",
+    "merchantTransactionId": "5fed57c5-0636-49f6-a0d6-b22016b6d1d5/113",
+    "result": {
+        "code": "000.100.110",
+        "description": "Request successfully processed in 'Merchant in Integrator Test Mode'"
+    },
+    "card": {
+        "bin": "543458",
+        "last4Digits": "0006",
+        "holder": "Test Test",
+        "expiryMonth": "03",
+        "expiryYear": "2025"
+    },
+    "customer": {
+        "ip": "46.189.144.108"
+    },
+    "risk": {
+        "score": "0"
+    },
+    "threeDSecure": {
+        "eci": "02",
+        "version": "2.2.0",
+        "dsTransactionId": "20baa2d8-55f7-406e-9572-ee6dea8e9e08",
+        "challengeMandatedIndicator": "Y",
+        "acsTransactionId": "648bf892-a7fd-47b3-b8f9-fea4ee069039",
+        "authType": "03",
+        "flow": "challenge"
+    },
+    "buildNumber": "f5a5bb660933110a9ec9975cb7c9caead40c1e54@2022-10-10 08:12:19 +0000",
+    "timestamp": "2022-10-16 00:01:49+0000",
+    "ndc": "8ac7a4ca7e6591b4017e68b36c91098a_8333e0f3f5494a7ba5181442ed3b5976"
+}

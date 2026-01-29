@@ -1,0 +1,89 @@
+{
+  "authentication": {
+    "3ds": {
+      "transactionId": "AgEAACQzV5HKXE70k1enDdUknUc="
+    },
+    "3ds2": {
+      "3dsServerTransactionId": "787341e2-fff2-4051-9f18-7eb2fcc7324a",
+      "acsTransactionId": "4db32ffa-d781-40ce-aab5-08b4425005e5",
+      "directoryServerId": "A999999999",
+      "dsTransactionId": "24335791-ca5c-4ef4-9357-a70dd5249d47",
+      "methodSupported": "NOT_SUPPORTED",
+      "protocolVersion": "2.1.0",
+      "requestorId": "MER",
+      "requestorName": "Business Class",
+      "transactionStatus": "C"
+    },
+    "amount": 100.00,
+    "method": "OUT_OF_BAND",
+    "payerInteraction": "REQUIRED",
+    "redirect": {
+      "customizedHtml": {
+        "3ds2": {
+          "acsUrl": "https://na.gateway.mastercard.com/acs/amex/v2/prompt",
+          "cReq": "eyJ0aHJlZURTU2VydmVyVHJhbnNJRCI6Ijc4NzM0MWUyLWZmZjItNDA1MS05ZjE4LTdlYjJmY2M3MzI0YSJ9"
+        }
+      },
+      "domainName": "na.gateway.mastercard.com",
+      "html": "<div id=\"threedsChallengeRedirect\" xmlns=\"http://www.w3.org/1999/html\"style=\" height: 100vh\"> <form id =\"threedsChallengeRedirectForm\" method=\"POST\" action=\"https://na.gateway.mastercard.com/acs/amex/v2/prompt\" target=\"challengeFrame\"> <input type=\"hidden\" name=\"creq\" value=\"eyJ0aHJlZURTU2VydmVyVHJhbnNJRCI6Ijc4NzM0MWUyLWZmZjItNDA1MS05ZjE4LTdlYjJmY2M3MzI0YSJ9\" /> </form> <iframe id=\"challengeFrame\" name=\"challengeFrame\" width=\"100%\" height=\"100%\" ></iframe> <script id=\"authenticate-payer-script\"> var e=document.getElementById(\"threedsChallengeRedirectForm\"); if (e) { e.submit(); if (e.parentNode !== null) { e.parentNode.removeChild(e); } } </script> </div>"
+    },
+    "time": "2023-01-30T14:14:03.876Z",
+    "version": "3DS2"
+  },
+  "correlationId": "test",
+  "device": {
+    "browser": "MOZILLA",
+    "ipAddress": "127.0.0.1"
+  },
+  "merchant": "TEST3585675994",
+  "order": {
+    "amount": 100.00,
+    "authenticationStatus": "AUTHENTICATION_PENDING",
+    "creationTime": "2023-01-30T14:10:22.327Z",
+    "currency": "USD",
+    "id": "129908e3-54bb-4724-a9d4-72557a127580",
+    "lastUpdatedTime": "2023-01-30T14:14:03.867Z",
+    "merchantCategoryCode": "4722",
+    "status": "AUTHENTICATION_INITIATED",
+    "totalAuthorizedAmount": 0,
+    "totalCapturedAmount": 0,
+    "totalRefundedAmount": 0,
+    "valueTransfer": {
+      "accountType": "NOT_A_TRANSFER"
+    }
+  },
+  "response": {
+    "gatewayCode": "PENDING",
+    "gatewayRecommendation": "PROCEED"
+  },
+  "result": "PENDING",
+  "sourceOfFunds": {
+    "provided": {
+      "card": {
+        "brand": "AMEX",
+        "expiry": {
+          "month": "1",
+          "year": "39"
+        },
+        "fundingMethod": "CREDIT",
+        "issuer": "AMERICAN EXPRESS",
+        "number": "340000xxxxx0051",
+        "scheme": "AMEX"
+      }
+    },
+    "type": "CARD"
+  },
+  "timeOfLastUpdate": "2023-01-30T14:14:03.867Z",
+  "timeOfRecord": "2023-01-30T14:10:22.327Z",
+  "transaction": {
+    "acquirer": {
+      "merchantId": "3585675994"
+    },
+    "amount": 100.00,
+    "authenticationStatus": "AUTHENTICATION_PENDING",
+    "currency": "USD",
+    "id": "fac13f65-10e6-4105-997e-45512df4209e",
+    "type": "AUTHENTICATION"
+  },
+  "version": "69"
+}

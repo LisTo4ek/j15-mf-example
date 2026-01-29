@@ -1,0 +1,10 @@
+{
+  "correlationId": "test",
+  "error": {
+    "cause": "INVALID_REQUEST",
+    "explanation": "Value 'f3be58d4-b...6ddf6b1ed9' is invalid. Transaction Not Found",
+    "field": "transactionid",
+    "validationType": "INVALID"
+  },
+  "result": "ERROR"
+}

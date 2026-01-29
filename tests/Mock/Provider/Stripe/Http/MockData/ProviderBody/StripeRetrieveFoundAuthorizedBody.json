@@ -1,0 +1,164 @@
+{
+    "id": "pi_3M2zH4F3hofkH2gl1NQFayrC",
+    "object": "payment_intent",
+    "amount": 6000,
+    "amount_capturable": 6000,
+    "amount_details": {
+        "tip": {}
+    },
+    "amount_received": 0,
+    "application": null,
+    "application_fee_amount": null,
+    "automatic_payment_methods": null,
+    "canceled_at": null,
+    "cancellation_reason": null,
+    "capture_method": "manual",
+    "charges": {
+        "object": "list",
+        "data": [
+            {
+                "id": "ch_3M2zH4F3hofkH2gl1CHy032M",
+                "object": "charge",
+                "amount": 6000,
+                "amount_captured": 0,
+                "amount_refunded": 0,
+                "application": null,
+                "application_fee": null,
+                "application_fee_amount": null,
+                "balance_transaction": null,
+                "billing_details": {
+                    "address": {
+                        "city": "Kyiv",
+                        "country": "UA",
+                        "line1": "some line 1",
+                        "line2": "some line 2",
+                        "postal_code": "03035",
+                        "state": "Kyiv"
+                    },
+                    "email": "test@gmail.com",
+                    "name": "Maksym Sgarov",
+                    "phone": null
+                },
+                "calculated_statement_descriptor": "BUSINESS-CLASS.COM",
+                "captured": false,
+                "created": 1668181059,
+                "currency": "gbp",
+                "customer": null,
+                "description": null,
+                "destination": null,
+                "dispute": null,
+                "disputed": false,
+                "failure_balance_transaction": null,
+                "failure_code": null,
+                "failure_message": null,
+                "fraud_details": {},
+                "invoice": null,
+                "livemode": false,
+                "metadata": {
+                    "merchant_transaction_id": "4a7d6636-462b-48a2-a703-942ba7382288/165"
+                },
+                "on_behalf_of": null,
+                "order": null,
+                "outcome": {
+                    "network_status": "approved_by_network",
+                    "reason": null,
+                    "risk_level": "normal",
+                    "risk_score": 46,
+                    "seller_message": "Payment complete.",
+                    "type": "authorized"
+                },
+                "paid": true,
+                "payment_intent": "pi_3M2zH4F3hofkH2gl1NQFayrC",
+                "payment_method": "pm_1M2zH4F3hofkH2glf5Q66E0t",
+                "payment_method_details": {
+                    "card": {
+                        "brand": "visa",
+                        "checks": {
+                            "address_line1_check": "pass",
+                            "address_postal_code_check": "pass",
+                            "cvc_check": "pass"
+                        },
+                        "country": "US",
+                        "exp_month": 3,
+                        "exp_year": 2025,
+                        "fingerprint": "zbZaEPWYxZFT7cKW",
+                        "funding": "credit",
+                        "installments": null,
+                        "last4": "3063",
+                        "mandate": null,
+                        "moto": null,
+                        "network": "visa",
+                        "three_d_secure": {
+                            "authentication_flow": "challenge",
+                            "result": "authenticated",
+                            "result_reason": null,
+                            "version": "1.0.2"
+                        },
+                        "wallet": null
+                    },
+                    "type": "card"
+                },
+                "receipt_email": null,
+                "receipt_number": null,
+                "receipt_url": "https://pay.stripe.com/receipts/payment/CAcaFwoVYWNjdF8xR0ZvUjFGM2hvZmtIMmdsKM_YuZsGMgarAWzdGjo6LBZsXpt_UC14DeSJexFWoRfDqg4njEN4iDacjllLMwKopeHmC9aULjbrbW4a",
+                "refunded": false,
+                "refunds": {
+                    "object": "list",
+                    "data": [],
+                    "has_more": false,
+                    "total_count": 0,
+                    "url": "/v1/charges/ch_3M2zH4F3hofkH2gl1CHy032M/refunds"
+                },
+                "review": null,
+                "shipping": null,
+                "source": null,
+                "source_transfer": null,
+                "statement_descriptor": null,
+                "statement_descriptor_suffix": null,
+                "status": "succeeded",
+                "transfer_data": null,
+                "transfer_group": null
+            }
+        ],
+        "has_more": false,
+        "total_count": 1,
+        "url": "/v1/charges?payment_intent=pi_3M2zH4F3hofkH2gl1NQFayrC"
+    },
+    "client_secret": "pi_3M2zH4F3hofkH2gl1NQFayrC_secret_nUSYlN6k9V3Cg3wG5cGBH1A81",
+    "confirmation_method": "automatic",
+    "created": 1668180970,
+    "currency": "gbp",
+    "customer": null,
+    "description": null,
+    "invoice": null,
+    "last_payment_error": null,
+    "livemode": false,
+    "metadata": {
+        "merchant_transaction_id": "4a7d6636-462b-48a2-a703-942ba7382288/165"
+    },
+    "next_action": null,
+    "on_behalf_of": null,
+    "payment_method": "pm_1M2zH4F3hofkH2glf5Q66E0t",
+    "payment_method_options": {
+        "card": {
+            "installments": null,
+            "mandate_options": null,
+            "network": null,
+            "request_three_d_secure": "any"
+        }
+    },
+    "payment_method_types": [
+        "card"
+    ],
+    "processing": null,
+    "receipt_email": null,
+    "review": null,
+    "setup_future_usage": null,
+    "shipping": null,
+    "source": null,
+    "statement_descriptor": null,
+    "statement_descriptor_suffix": null,
+    "status": "requires_capture",
+    "transfer_data": null,
+    "transfer_group": null
+}

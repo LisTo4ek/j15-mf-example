@@ -1,0 +1,93 @@
+{
+  "authentication": {
+    "transactionId": "272164bc-52f1-4f53-a417-a73e0f0cffd7"
+  },
+  "authorizationResponse": {
+    "posData": "1605S0100130",
+    "transactionIdentifier": "AmexTidTest"
+  },
+  "device": {
+    "browser": "MOZILLA",
+    "ipAddress": "127.0.0.1"
+  },
+  "gatewayEntryPoint": "WEB_SERVICES_API",
+  "merchant": "TEST3585675994",
+  "order": {
+    "amount": 100.00,
+    "authenticationStatus": "AUTHENTICATION_NOT_SUPPORTED",
+    "chargeback": {
+      "amount": 0,
+      "currency": "USD"
+    },
+    "creationTime": "2023-01-30T14:28:46.667Z",
+    "currency": "USD",
+    "id": "b8e281aa-b633-4113-bb4e-80432ffe8ad8",
+    "lastUpdatedTime": "2023-01-30T14:30:59.752Z",
+    "merchantAmount": 100.00,
+    "merchantCategoryCode": "4722",
+    "merchantCurrency": "USD",
+    "reference": "b8e281aa-b633-4113-bb4e-80432ffe8ad8",
+    "status": "AUTHORIZED",
+    "totalAuthorizedAmount": 100.00,
+    "totalCapturedAmount": 0.00,
+    "totalDisbursedAmount": 0.00,
+    "totalRefundedAmount": 0.00
+  },
+  "response": {
+    "acquirerCode": "000",
+    "acquirerMessage": "Approved ",
+    "cardSecurityCode": {
+      "acquirerCode": "N",
+      "gatewayCode": "NO_MATCH"
+    },
+    "gatewayCode": "APPROVED",
+    "gatewayRecommendation": "RESUBMIT_WITH_ALTERNATIVE_PAYMENT_DETAILS"
+  },
+  "result": "SUCCESS",
+  "risk": {
+    "response": {
+      "gatewayCode": "NOT_CHECKED",
+      "review": {
+        "decision": "NOT_REQUIRED"
+      }
+    }
+  },
+  "sourceOfFunds": {
+    "provided": {
+      "card": {
+        "brand": "AMEX",
+        "expiry": {
+          "month": "1",
+          "year": "39"
+        },
+        "fundingMethod": "CREDIT",
+        "issuer": "AMERICAN EXPRESS US CONSUMER",
+        "number": "371449xxxxx8431",
+        "scheme": "AMEX",
+        "storedOnFile": "NOT_STORED"
+      }
+    },
+    "type": "CARD"
+  },
+  "timeOfLastUpdate": "2023-01-30T14:30:59.752Z",
+  "timeOfRecord": "2023-01-30T14:30:59.589Z",
+  "transaction": {
+    "acquirer": {
+      "batch": 1,
+      "id": "AMEXGWS",
+      "merchantId": "3585675994"
+    },
+    "amount": 100.00,
+    "authenticationStatus": "AUTHENTICATION_NOT_SUPPORTED",
+    "authorizationCode": "006485",
+    "currency": "USD",
+    "id": "e8f7dbfc-dbc2-405d-905c-e474ecde9406",
+    "receipt": "23013038",
+    "reference": "272164bc-52f1-4f53-a417-a73e0f0cffd7",
+    "source": "TELEPHONE_ORDER",
+    "stan": "38",
+    "terminal": "00001",
+    "type": "AUTHORIZATION"
+  },
+  "version": "69"
+}

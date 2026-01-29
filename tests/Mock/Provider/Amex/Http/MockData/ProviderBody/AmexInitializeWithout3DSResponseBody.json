@@ -1,0 +1,52 @@
+{
+    "authentication": {
+        "acceptVersions": "3DS1,3DS2",
+        "channel": "PAYER_BROWSER",
+        "purpose": "PAYMENT_TRANSACTION",
+        "redirect": {
+            "html": "<script id=\"initiate-authentication-script\"></script>"
+        },
+        "version": "NONE"
+    },
+    "correlationId": "2967d8f6-dd5b-4885-928f-bf9cedc965ff",
+    "merchant": "TEST3585675994",
+    "order": {
+        "authenticationStatus": "AUTHENTICATION_NOT_SUPPORTED",
+        "creationTime": "2023-01-30T14:06:50.880Z",
+        "currency": "USD",
+        "id": "3ae45a4c-2fb7-43f3-b52a-fc81d22eba2c",
+        "lastUpdatedTime": "2023-01-30T14:06:50.847Z",
+        "merchantCategoryCode": "4722",
+        "status": "AUTHENTICATION_UNSUCCESSFUL",
+        "totalAuthorizedAmount": 0,
+        "totalCapturedAmount": 0,
+        "totalRefundedAmount": 0
+    },
+    "response": {
+        "gatewayCode": "DECLINED",
+        "gatewayRecommendation": "PROCEED"
+    },
+    "result": "FAILURE",
+    "sourceOfFunds": {
+        "provided": {
+            "card": {
+                "brand": "AMEX",
+                "fundingMethod": "CREDIT",
+                "issuer": "AMERICAN EXPRESS US CONSUMER",
+                "number": "371449xxxxx8431",
+                "scheme": "AMEX"
+            }
+        },
+        "type": "CARD"
+    },
+    "timeOfLastUpdate": "2023-01-30T14:06:50.847Z",
+    "timeOfRecord": "2023-01-30T14:06:50.880Z",
+    "transaction": {
+        "amount": 0,
+        "authenticationStatus": "AUTHENTICATION_NOT_SUPPORTED",
+        "currency": "GBP",
+        "id": "2967d8f6-dd5b-4885-928f-bf9cedc965ff",
+        "type": "AUTHENTICATION"
+    },
+    "version": "69"
+}

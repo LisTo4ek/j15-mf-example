@@ -1,0 +1,64 @@
+{
+    "id": "8ac7a4a08f772827018f78cdfef97e07",
+    "paymentBrand": "MASTER",
+    "amount": "3600.00",
+    "currency": "EUR",
+    "merchantTransactionId": "b31c3b92-d928-45a0-8e63-b5c89463242e",
+    "result": {
+        "code": "000.200.000",
+        "description": "transaction pending"
+    },
+    "card": {
+        "bin": "520000",
+        "last4Digits": "0007",
+        "holder": "Vitalii Aloshyn",
+        "expiryMonth": "***",
+        "expiryYear": "***"
+    },
+    "customer": {
+        "ip": "46.189.144.108",
+        "browser": {
+            "acceptHeader": "text/html",
+            "language": "en",
+            "screenHeight": "1080",
+            "screenWidth": "1920",
+            "timezone": "60",
+            "userAgent": "PostmanRuntime/7.38.0",
+            "javaEnabled": "0",
+            "screenColorDepth": "48",
+            "challengeWindow": "5",
+            "javascriptEnabled": "1"
+        }
+    },
+    "threeDSecure": {
+        "eci": "01"
+    },
+    "redirect": {
+        "url": "https://test.oppwa.com/connectors/demo/simulator.link?ndcid=8ac7a4ca7e6591b4017e68b36c91098a_65bf632cc769422d86e1b7350711b1a1",
+        "parameters": [
+            {
+                "name": "TermUrl",
+                "value": "https://test.oppwa.com/connectors/asyncresponse_simulator;jsessionid=CFB73F54471D43259079C2A85628A2D3.uat01-vm-con01?asyncsource=THREEDSECURE&ndcid=8ac7a4ca7e6591b4017e68b36c91098a_65bf632cc769422d86e1b7350711b1a1"
+            },
+            {
+                "name": "MD",
+                "value": "8ac7a4a08f772827018f78cdfef97e07"
+            },
+            {
+                "name": "REMOTEADDRESS",
+                "value": "10.71.36.32"
+            },
+            {
+                "name": "PaReq",
+                "value": "IT8ubu+5z4YupUCOEHKsbiPep8UzIAcPKJEjpwGlzD8#NTIwMDAwMDAwMDAwMDAwNyMzNjAwLjAwIEVVUiM"
+            },
+            {
+                "name": "connector",
+                "value": "THREEDSECURE"
+            }
+        ]
+    },
+    "buildNumber": "29f607d3d547ec7b4306f2fe22c16e15304194b3@2024-05-13 13:22:28 +0000",
+    "timestamp": "2024-05-14 20:31:57+0000",
+    "ndc": "8ac7a4ca7e6591b4017e68b36c91098a_65bf632cc769422d86e1b7350711b1a1"
+}

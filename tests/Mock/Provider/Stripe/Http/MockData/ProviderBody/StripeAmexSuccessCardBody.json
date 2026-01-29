@@ -1,0 +1,160 @@
+{
+    "id": "pi_3LsjjlF3hofkH2gl1S5uGzsr",
+    "object": "payment_intent",
+    "amount": 402828,
+    "capture_method": "manual",
+    "confirmation_method": "manual",
+    "currency": "gbp",
+    "last_payment_error": null,
+    "livemode": true,
+    "next_action": null,
+    "payment_method": "pm_1LsjjlF3hofkH2glbBhUs4Q8",
+    "status": "requires_capture",
+    "amount_capturable": 402828,
+    "amount_details": {
+        "tip": {
+        }
+    },
+    "amount_received": 0,
+    "application": null,
+    "application_fee_amount": null,
+    "automatic_payment_methods": null,
+    "canceled_at": null,
+    "cancellation_reason": null,
+    "charges": {
+        "object": "list",
+        "data": [
+            {
+                "id": "ch_3LsjjlF3hofkH2gl1GLi5eFv",
+                "object": "charge",
+                "amount": 402828,
+                "amount_captured": 0,
+                "amount_refunded": 0,
+                "application": null,
+                "application_fee": null,
+                "application_fee_amount": null,
+                "balance_transaction": null,
+                "billing_details": {
+                    "address": {
+                        "city": null,
+                        "country": null,
+                        "line1": null,
+                        "line2": null,
+                        "postal_code": "wd174ru",
+                        "state": null
+                    },
+                    "email": null,
+                    "name": "Test Test",
+                    "phone": null
+                },
+                "calculated_statement_descriptor": "BUSINESS-CLASS.COM",
+                "captured": false,
+                "created": 1665737966,
+                "currency": "gbp",
+                "customer": null,
+                "description": null,
+                "destination": null,
+                "dispute": null,
+                "disputed": false,
+                "failure_balance_transaction": null,
+                "failure_code": null,
+                "failure_message": null,
+                "fraud_details": {
+                },
+                "invoice": null,
+                "livemode": true,
+                "metadata": {
+                },
+                "on_behalf_of": null,
+                "order": null,
+                "outcome": {
+                    "network_status": "approved_by_network",
+                    "reason": null,
+                    "risk_level": "normal",
+                    "risk_score": 1,
+                    "seller_message": "Payment complete.",
+                    "type": "authorized"
+                },
+                "paid": true,
+                "payment_intent": "pi_3LsjjlF3hofkH2gl1S5uGzsr",
+                "payment_method": "pm_1LsjjlF3hofkH2glbBhUs4Q8",
+                "payment_method_details": {
+                    "card": {
+                        "brand": "amex",
+                        "checks": {
+                            "address_line1_check": null,
+                            "address_postal_code_check": "pass",
+                            "cvc_check": "pass"
+                        },
+                        "country": "GB",
+                        "exp_month": 8,
+                        "exp_year": 2027,
+                        "fingerprint": "md0XiCRjrEm9cojs",
+                        "funding": "credit",
+                        "installments": null,
+                        "last4": "8431",
+                        "mandate": null,
+                        "moto": null,
+                        "network": "amex",
+                        "three_d_secure": null,
+                        "wallet": null
+                    },
+                    "type": "card"
+                },
+                "receipt_email": null,
+                "receipt_number": null,
+                "receipt_url": "https://pay.stripe.com/receipts/payment/CAcQARoXChVhY2N0XzFHRm9SMUYzaG9ma0gyZ2wo78mkmgYyBhN79P-T5zosFnR2n1VedRjyuypj1zkbkVJS68LBbWwJXyUp06F9kF5uQhEfr4p3uJmswN8",
+                "refunded": false,
+                "refunds": {
+                    "object": "list",
+                    "data": [
+                    ],
+                    "has_more": false,
+                    "total_count": 0,
+                    "url": "/v1/charges/ch_3LsjjlF3hofkH2gl1GLi5eFv/refunds"
+                },
+                "review": null,
+                "shipping": null,
+                "source": null,
+                "source_transfer": null,
+                "statement_descriptor": null,
+                "statement_descriptor_suffix": null,
+                "status": "succeeded",
+                "transfer_data": null,
+                "transfer_group": null
+            }
+        ],
+        "has_more": false,
+        "total_count": 1,
+        "url": "/v1/charges?payment_intent=pi_3LsjjlF3hofkH2gl1S5uGzsr"
+    },
+    "client_secret": "pi_3LsjjlF3hofkH2gl1S5uGzsr_secret_tvZ7ESr75OPePKXvPD8CgesvB",
+    "created": 1665737965,
+    "customer": null,
+    "description": null,
+    "invoice": null,
+    "metadata": {
+    },
+    "on_behalf_of": null,
+    "payment_method_options": {
+        "card": {
+            "installments": null,
+            "mandate_options": null,
+            "network": null,
+            "request_three_d_secure": "automatic"
+        }
+    },
+    "payment_method_types": [
+        "card"
+    ],
+    "processing": null,
+    "receipt_email": null,
+    "review": null,
+    "setup_future_usage": null,
+    "shipping": null,
+    "source": null,
+    "statement_descriptor": null,
+    "statement_descriptor_suffix": null,
+    "transfer_data": null,
+    "transfer_group": null
+}

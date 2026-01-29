@@ -1,0 +1,120 @@
+{
+  "amount": 3600.0,
+  "authenticationStatus": "AUTHENTICATION_SUCCESSFUL",
+  "authenticationVersion": "NONE",
+  "chargeback": {
+    "amount": 0,
+    "currency": "USD"
+  },
+  "creationTime": "2023-11-10T12:23:50.452Z",
+  "currency": "USD",
+  "device": {
+    "browser": "PostmanRuntime/7.34.0",
+    "ipAddress": "46.189.144.108"
+  },
+  "id": "1a08536c-e24f-4721-acdd-690cd88c-543",
+  "lastUpdatedTime": "2023-11-10T12:24:12.092Z",
+  "merchant": "TEST3585675994",
+  "merchantAmount": 3600.0,
+  "merchantCategoryCode": "4722",
+  "merchantCurrency": "USD",
+  "reference": "1a08536c-e24f-4721-acdd-690cd88c-543",
+  "result": "SUCCESS",
+  "risk": {
+    "response": {
+      "gatewayCode": "NOT_CHECKED",
+      "review": {
+        "decision": "NOT_REQUIRED"
+      }
+    }
+  },
+  "shipping": {
+    "contact": {
+      "email": "vitaliy.alyoshin@gmail.com"
+    }
+  },
+  "sourceOfFunds": {
+    "provided": {
+      "card": {
+        "brand": "AMEX",
+        "expiry": {
+          "month": "1",
+          "year": "39"
+        },
+        "fundingMethod": "CREDIT",
+        "issuer": "AMERICAN EXPRESS US CONSUMER",
+        "nameOnCard": "Vitalii Aloshyn",
+        "number": "371449xxxxx8431",
+        "scheme": "AMEX",
+        "storedOnFile": "NOT_STORED"
+      }
+    },
+    "type": "CARD"
+  },
+  "status": "AUTHENTICATED",
+  "totalAuthorizedAmount": 0.0,
+  "totalCapturedAmount": 0.0,
+  "totalDisbursedAmount": 0.0,
+  "totalRefundedAmount": 0.0,
+  "transaction": [
+    {
+      "authentication": {
+        "acceptVersions": "3DS1,3DS2",
+        "channel": "PAYER_BROWSER",
+        "payerInteraction": "NOT_POSSIBLE",
+        "purpose": "PAYMENT_TRANSACTION",
+        "version": "NONE"
+      },
+      "merchant": "TEST3585675994",
+      "order": {
+        "amount": 0,
+        "authenticationStatus": "AUTHENTICATION_NOT_SUPPORTED",
+        "chargeback": {
+          "amount": 0,
+          "currency": "USD"
+        },
+        "creationTime": "2023-11-10T12:23:50.452Z",
+        "currency": "USD",
+        "id": "1a08536c-e24f-4721-acdd-690cd88c-543",
+        "lastUpdatedTime": "2023-11-10T12:24:12.092Z",
+        "merchantAmount": 0,
+        "merchantCategoryCode": "4722",
+        "merchantCurrency": "USD",
+        "status": "AUTHENTICATED",
+        "totalAuthorizedAmount": 0,
+        "totalCapturedAmount": 0,
+        "totalDisbursedAmount": 0,
+        "totalRefundedAmount": 0
+      },
+      "response": {
+        "gatewayCode": "DECLINED",
+        "gatewayRecommendation": "PROCEED"
+      },
+      "result": "FAILURE",
+      "sourceOfFunds": {
+        "provided": {
+          "card": {
+            "brand": "AMEX",
+            "fundingMethod": "CREDIT",
+            "issuer": "AMERICAN EXPRESS US CONSUMER",
+            "nameOnCard": "Vitalii Aloshyn",
+            "number": "371449xxxxx8431",
+            "scheme": "AMEX"
+          }
+        },
+        "type": "CARD"
+      },
+      "timeOfLastUpdate": "2023-11-10T12:23:50.573Z",
+      "timeOfRecord": "2023-11-10T12:23:50.573Z",
+      "transaction": {
+        "amount": 0,
+        "authenticationStatus": "AUTHENTICATION_NOT_SUPPORTED",
+        "currency": "USD",
+        "id": "1ee7fc40-0bad-6694-aa65-b33910dbd2c4",
+        "stan": "0",
+        "type": "AUTHENTICATION"
+      },
+      "version": "69"
+    }
+  ]
+}

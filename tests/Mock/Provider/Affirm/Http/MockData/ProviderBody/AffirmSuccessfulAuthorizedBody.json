@@ -1,0 +1,23 @@
+{
+    "authorization_expiration": "2025-01-18T17:48:53Z",
+    "checkout_id": "H25D8BDW9KYNGLN1",
+    "amount": 159696,
+    "status": "authorized",
+    "remove_tax": false,
+    "provider_id": 1,
+    "order_id": "2531-1",
+    "currency": "USD",
+    "amount_refunded": 0,
+    "created": "2024-12-19T17:44:03Z",
+    "id": "99CX-549O",
+    "events": [
+        {
+            "type": "auth",
+            "reference_id": "25713476-06f9-4941-b5df-a1cea07a-261",
+            "amount": 159696,
+            "currency": "USD",
+            "created": "2024-12-19T17:48:52Z",
+            "id": "JOYWG6DAFLFW6RL3"
+        }
+    ]
+}

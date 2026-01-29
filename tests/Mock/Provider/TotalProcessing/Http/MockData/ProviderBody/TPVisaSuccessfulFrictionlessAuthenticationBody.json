@@ -1,0 +1,38 @@
+{
+    "id": "8ac7a49f83d5eca90183dd455a0d5a16",
+    "paymentType": "PA",
+    "paymentBrand": "VISA",
+    "amount": "60.00",
+    "currency": "EUR",
+    "descriptor": "5402.7065.1873 businessclassllc test - 3D ",
+    "merchantTransactionId": "d49c7d6f-6f80-4bcd-9efe-0e671478b830/101",
+    "result": {
+        "code": "000.100.110",
+        "description": "Request successfully processed in 'Merchant in Integrator Test Mode'"
+    },
+    "card": {
+        "bin": "420000",
+        "last4Digits": "0091",
+        "holder": "Test Test",
+        "expiryMonth": "03",
+        "expiryYear": "2025"
+    },
+    "customer": {
+        "ip": "46.189.144.108"
+    },
+    "risk": {
+        "score": "0"
+    },
+    "threeDSecure": {
+        "eci": "05",
+        "version": "2.2.0",
+        "dsTransactionId": "20baa2d8-55f7-406e-9572-ee6dea8e9e08",
+        "challengeMandatedIndicator": "Y",
+        "acsTransactionId": "648bf892-a7fd-47b3-b8f9-fea4ee069039",
+        "authType": "03",
+        "flow": "challenge"
+    },
+    "buildNumber": "f5a5bb660933110a9ec9975cb7c9caead40c1e54@2022-10-10 08:12:19 +0000",
+    "timestamp": "2022-10-15 20:10:53+0000",
+    "ndc": "8ac7a4ca7e6591b4017e68b36c91098a_f21a33c3e6cf4d1fae4c3900d8bc34db"
+}

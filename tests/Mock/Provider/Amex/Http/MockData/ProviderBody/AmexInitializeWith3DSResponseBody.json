@@ -1,0 +1,65 @@
+{
+  "authentication": {
+    "3ds2": {
+      "directoryServerId": "A999999999",
+      "methodCompleted": false,
+      "methodSupported": "SUPPORTED",
+      "protocolVersion": "2.1.0",
+      "requestorId": "MER",
+      "requestorName": "Business Class"
+    },
+    "acceptVersions": "3DS1,3DS2",
+    "channel": "PAYER_BROWSER",
+    "purpose": "PAYMENT_TRANSACTION",
+    "redirect": {
+      "customizedHtml": {
+        "3ds2": {
+          "methodPostData": "eyJ0aHJlZURTTWV0aG9kTm90aWZpY2F0aW9uVVJMIjoiaHR0cHM6Ly9uYS5nYXRld2F5Lm1hc3RlcmNhcmQuY29tL2NhbGxiYWNrSW50ZXJmYWNlL2dhdGV3YXkvZWQ2ZTY4OWIyMDBiNDMwNWJkMjRkOWE1ZjJhZTQ2NjA2NjU3ZmM0YzQ5MWQ4ZmUwNTQ1ZjNlOTdjNGUzODA3NCIsInRocmVlRFNTZXJ2ZXJUcmFuc0lEIjoiZjljOWFmOWYtZDQ1OS00MTIwLWFjMmYtY2I4MDA2ZTI5NDBlIn0=",
+          "methodUrl": "https://na.gateway.mastercard.com/acs/mastercard/v2/method"
+        }
+      },
+      "html": "<div id=\"initiate3dsSimpleRedirect\" xmlns=\"http://www.w3.org/1999/html\"> <iframe id=\"methodFrame\" name=\"methodFrame\" height=\"100\" width=\"200\" > </iframe> <form id =\"initiate3dsSimpleRedirectForm\" method=\"POST\" action=\"https://na.gateway.mastercard.com/acs/mastercard/v2/method\" target=\"methodFrame\"> <input type=\"hidden\" name=\"threeDSMethodData\" value=\"eyJ0aHJlZURTTWV0aG9kTm90aWZpY2F0aW9uVVJMIjoiaHR0cHM6Ly9uYS5nYXRld2F5Lm1hc3RlcmNhcmQuY29tL2NhbGxiYWNrSW50ZXJmYWNlL2dhdGV3YXkvZWQ2ZTY4OWIyMDBiNDMwNWJkMjRkOWE1ZjJhZTQ2NjA2NjU3ZmM0YzQ5MWQ4ZmUwNTQ1ZjNlOTdjNGUzODA3NCIsInRocmVlRFNTZXJ2ZXJUcmFuc0lEIjoiZjljOWFmOWYtZDQ1OS00MTIwLWFjMmYtY2I4MDA2ZTI5NDBlIn0=\" /> </form> <script id=\"initiate-authentication-script\"> var e=document.getElementById(\"initiate3dsSimpleRedirectForm\"); if (e) { e.submit(); if (e.parentNode !== null) { e.parentNode.removeChild(e); } } </script> </div>"
+    },
+    "version": "3DS2"
+  },
+  "correlationId": "17c5914d-9ac3-4d20-96f6-c0983ff8d197",
+  "merchant": "TEST3585675994",
+  "order": {
+    "authenticationStatus": "AUTHENTICATION_AVAILABLE",
+    "creationTime": "2023-01-30T14:05:14.253Z",
+    "currency": "GBP",
+    "id": "4b54e01d-1862-4455-97f4-a4a41c520202",
+    "lastUpdatedTime": "2023-01-30T14:05:14.221Z",
+    "merchantCategoryCode": "4722",
+    "status": "AUTHENTICATION_INITIATED",
+    "totalAuthorizedAmount": 0,
+    "totalCapturedAmount": 0,
+    "totalRefundedAmount": 0
+  },
+  "response": {
+    "gatewayCode": "AUTHENTICATION_IN_PROGRESS",
+    "gatewayRecommendation": "PROCEED"
+  },
+  "result": "SUCCESS",
+  "sourceOfFunds": {
+    "provided": {
+      "card": {
+        "brand": "AMEX",
+        "fundingMethod": "CREDIT",
+        "number": "340353xxxxx0900",
+        "scheme": "AMEX"
+      }
+    },
+    "type": "CARD"
+  },
+  "timeOfLastUpdate": "2023-01-30T14:05:14.221Z",
+  "timeOfRecord": "2023-01-30T14:05:14.253Z",
+  "transaction": {
+    "amount": 0,
+    "authenticationStatus": "AUTHENTICATION_AVAILABLE",
+    "currency": "GBP",
+    "id": "17c5914d-9ac3-4d20-96f6-c0983ff8d197",
+    "type": "AUTHENTICATION"
+  },
+  "version": "69"
+}

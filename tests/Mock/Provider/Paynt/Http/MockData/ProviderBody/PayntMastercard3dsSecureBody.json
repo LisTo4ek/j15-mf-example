@@ -1,0 +1,51 @@
+{
+    "id": "342e0496293d9347960c18def8c14ed4",
+    "paymentType": "PA",
+    "paymentBrand": "MASTER",
+    "merchantTransactionId": "76a340fa-4121-4692-80a1-77f9f0ab9061/114",
+    "result": {
+        "code": "000.200.000",
+        "description": "transaction pending"
+    },
+    "card": {
+        "bin": "520000",
+        "last4Digits": "0007",
+        "holder": "Test Test",
+        "expiryMonth": "03",
+        "expiryYear": "2025"
+    },
+    "customer": {
+        "ip": "46.189.144.108"
+    },
+    "redirect": {
+        "url": "https://test.ppipe.net/connectors/demo/simulator.link?ndcid=8ac7a4ca7e6591b4017e68b36c91098a_2ee18d348d7341e3a682ae025c8c0b6f",
+        "parameters": [
+            {
+                "name": "connector",
+                "value": "THREEDSECURE"
+            },
+            {
+                "name": "TermUrl",
+                "value": "https://test.ppipe.net/connectors/asyncresponse_simulator;jsessionid=E0D8639FE18B809846E2DD16CEDC5D21.uat01-vm-con02?asyncsource=THREEDSECURE&ndcid=8ac7a4ca7e6591b4017e68b36c91098a_2ee18d348d7341e3a682ae025c8c0b6f"
+            },
+            {
+                "name": "MD",
+                "value": "8ac7a4a183d5eca80183de0613394da7"
+            },
+            {
+                "name": "PaReq",
+                "value": "IT8ubu+5z4YupUCOEHKsbiPep8UzIAcPKJEjpwGlzD8#NTIwMDAwMDAwMDAwMDAwNyM2MC4wMCBFVVIj"
+            },
+            {
+                "name": "REMOTEADDRESS",
+                "value": "10.71.36.33"
+            }
+        ]
+    },
+    "risk": {
+        "score": "0"
+    },
+    "buildNumber": "f5a5bb660933110a9ec9975cb7c9caead40c1e54@2022-10-10 08:12:19 +0000",
+    "timestamp": "2022-10-15 23:41:23+0000",
+    "ndc": "8ac7a4ca7e6591b4017e68b36c91098a_2ee18d348d7341e3a682ae025c8c0b6f"
+}

@@ -1,0 +1,81 @@
+{
+  "authorizationResponse": {
+    "posData": "1605S0100130",
+    "transactionIdentifier": "AmexTidTest"
+  },
+  "gatewayEntryPoint": "WEB_SERVICES_API",
+  "merchant": "TEST3585675994",
+  "order": {
+    "amount": 100.00,
+    "chargeback": {
+      "amount": 0,
+      "currency": "USD"
+    },
+    "creationTime": "2023-01-30T23:06:10.877Z",
+    "currency": "USD",
+    "id": "54753963-2a67-495c-9242-3832c5748443",
+    "lastUpdatedTime": "2023-01-30T23:07:18.219Z",
+    "merchantAmount": 100.00,
+    "merchantCategoryCode": "4722",
+    "merchantCurrency": "USD",
+    "status": "CANCELLED",
+    "totalAuthorizedAmount": 0.00,
+    "totalCapturedAmount": 0.00,
+    "totalDisbursedAmount": 0.00,
+    "totalRefundedAmount": 0.00
+  },
+  "response": {
+    "acquirerCode": "000",
+    "acquirerMessage": "Approved ",
+    "cardSecurityCode": {
+      "acquirerCode": "N",
+      "gatewayCode": "NO_MATCH"
+    },
+    "gatewayCode": "APPROVED"
+  },
+  "result": "SUCCESS",
+  "risk": {
+    "response": {
+      "gatewayCode": "NOT_CHECKED",
+      "review": {
+        "decision": "NOT_REQUIRED"
+      }
+    }
+  },
+  "sourceOfFunds": {
+    "provided": {
+      "card": {
+        "brand": "AMEX",
+        "expiry": {
+          "month": "1",
+          "year": "39"
+        },
+        "fundingMethod": "CREDIT",
+        "issuer": "AMERICAN EXPRESS",
+        "number": "340000xxxxx0051",
+        "scheme": "AMEX",
+        "storedOnFile": "NOT_STORED"
+      }
+    },
+    "type": "CARD"
+  },
+  "timeOfLastUpdate": "2023-01-30T23:07:18.219Z",
+  "timeOfRecord": "2023-01-30T23:07:18.191Z",
+  "transaction": {
+    "acquirer": {
+      "batch": 1,
+      "id": "AMEXGWS",
+      "merchantId": "3585675994"
+    },
+    "amount": 100.00,
+    "currency": "USD",
+    "id": "231374d4-82ad-4e8c-b923-3e4619142d1d",
+    "receipt": "23013044",
+    "source": "TELEPHONE_ORDER",
+    "stan": "44",
+    "targetTransactionId": "3582dd94-cbf0-4fb3-9517-7819d14849da",
+    "terminal": "00001",
+    "type": "VOID_AUTHORIZATION"
+  },
+  "version": "69"
+}

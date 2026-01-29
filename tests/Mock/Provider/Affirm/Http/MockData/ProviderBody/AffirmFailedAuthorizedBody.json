@@ -1,0 +1,5 @@
+{
+    "message": "The transaction could not be found.",
+    "status_code": 404,
+    "type": "not_found"
+}

@@ -1,0 +1,23 @@
+{
+    "id": "8ac7a4a283d5f6070183de2aa31d7ad9",
+    "paymentType": "PA",
+    "paymentBrand": "DISCOVER",
+    "merchantTransactionId": "d1a1f86c-8680-46f9-97e8-63ecff1a3bf1/118",
+    "result": {
+        "code": "600.200.500",
+        "description": "Invalid payment data. You are not configured for this currency or sub type (country or brand)"
+    },
+    "card": {
+        "bin": "620000",
+        "last4Digits": "0005",
+        "holder": "Test Test",
+        "expiryMonth": "03",
+        "expiryYear": "2025"
+    },
+    "customer": {
+        "ip": "46.189.144.108"
+    },
+    "buildNumber": "f5a5bb660933110a9ec9975cb7c9caead40c1e54@2022-10-10 08:12:19 +0000",
+    "timestamp": "2022-10-16 00:21:19+0000",
+    "ndc": "8ac7a4ca7e6591b4017e68b36c91098a_c01774f6dc6449e09892a741c03bf60a"
+}

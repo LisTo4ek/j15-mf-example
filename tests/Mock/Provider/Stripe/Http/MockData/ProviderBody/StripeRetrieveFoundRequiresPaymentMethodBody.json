@@ -1,0 +1,110 @@
+{
+    "id": "pi_3LICBwF3hofkH2gl0FR8EGhb",
+    "object": "payment_intent",
+    "amount": 5000,
+    "amount_capturable": 0,
+    "amount_details": {
+        "tip": {}
+    },
+    "amount_received": 0,
+    "application": null,
+    "application_fee_amount": null,
+    "automatic_payment_methods": null,
+    "canceled_at": null,
+    "cancellation_reason": null,
+    "capture_method": "manual",
+    "charges": {
+        "object": "list",
+        "data": [],
+        "has_more": false,
+        "total_count": 0,
+        "url": "/v1/charges?payment_intent=pi_3LICBwF3hofkH2gl0FR8EGhb"
+    },
+    "client_secret": "pi_3LICBwF3hofkH2gl0FR8EGhb_secret_********************",
+    "confirmation_method": "manual",
+    "created": 1663583552,
+    "currency": "usd",
+    "customer": null,
+    "description": null,
+    "invoice": null,
+    "last_payment_error": {
+        "code": "payment_intent_authentication_failure",
+        "doc_url": "https://stripe.com/docs/error-codes/payment-intent-authentication-failure",
+        "message": "The provided PaymentMethod has failed authentication. You can provide payment_method_data or a new PaymentMethod to attempt to fulfill this PaymentIntent again.",
+        "payment_method": {
+            "id": "pi_3LICBwF3hofkH2gl0FR8EGhb",
+            "object": "payment_method",
+            "billing_details": {
+                "address": {
+                    "city": null,
+                    "country": null,
+                    "line1": null,
+                    "line2": null,
+                    "postal_code": "01000",
+                    "state": null
+                },
+                "email": null,
+                "name": "Tets Test",
+                "phone": null
+            },
+            "card": {
+                "brand": "visa",
+                "checks": {
+                    "address_line1_check": null,
+                    "address_postal_code_check": "unchecked",
+                    "cvc_check": "unchecked"
+                },
+                "country": "US",
+                "exp_month": 3,
+                "exp_year": 2025,
+                "fingerprint": "zbZaEPWYxZFT7cKW",
+                "funding": "credit",
+                "generated_from": null,
+                "last4": "3063",
+                "networks": {
+                    "available": [
+                        "visa"
+                    ],
+                    "preferred": null
+                },
+                "three_d_secure_usage": {
+                    "supported": true
+                },
+                "wallet": null
+            },
+            "created": 1663583551,
+            "customer": null,
+            "livemode": false,
+            "metadata": {},
+            "type": "card"
+        },
+        "type": "invalid_request_error"
+    },
+    "livemode": false,
+    "metadata": {},
+    "next_action": null,
+    "on_behalf_of": null,
+    "payment_method": null,
+    "payment_method_options": {
+        "card": {
+            "installments": null,
+            "mandate_options": null,
+            "network": null,
+            "request_three_d_secure": "automatic"
+        }
+    },
+    "payment_method_types": [
+        "card"
+    ],
+    "processing": null,
+    "receipt_email": null,
+    "review": null,
+    "setup_future_usage": null,
+    "shipping": null,
+    "source": null,
+    "statement_descriptor": null,
+    "statement_descriptor_suffix": null,
+    "status": "requires_payment_method",
+    "transfer_data": null,
+    "transfer_group": null
+}

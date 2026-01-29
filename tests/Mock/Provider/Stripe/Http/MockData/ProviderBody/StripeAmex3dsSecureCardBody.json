@@ -1,0 +1,68 @@
+{
+    "id": "pi_3LvN68F3hofkH2gl0QnGeIRr",
+    "object": "payment_intent",
+    "last_payment_error": null,
+    "livemode": false,
+    "next_action": {
+        "redirect_to_url": {
+            "return_url": "http://ps.bcl.local:8088/notification/stripe",
+            "url": "https://hooks.stripe.com/redirect/authenticate/src_1LvN69F3hofkH2gluMPYuuro?client_secret=src_client_secret_8w9qQKm5aUpEZ0z0sGAdI60E&source_redirect_slug=test_YWNjdF8xR0ZvUjFGM2hvZmtIMmdsLF9NZWdUTkJFWnFVVU5INVY4NlhjYmdJMHJROWdGbGlP0100Ifv18kMc"
+        },
+        "type": "redirect_to_url"
+    },
+    "status": "requires_action",
+    "amount": 6000,
+    "amount_capturable": 0,
+    "amount_details": {
+        "tip": {
+        }
+    },
+    "amount_received": 0,
+    "application": null,
+    "application_fee_amount": null,
+    "automatic_payment_methods": null,
+    "canceled_at": null,
+    "cancellation_reason": null,
+    "capture_method": "manual",
+    "charges": {
+        "object": "list",
+        "data": [
+        ],
+        "has_more": false,
+        "total_count": 0,
+        "url": "/v1/charges?payment_intent=pi_3LvN68F3hofkH2gl0QnGeIRr"
+    },
+    "client_secret": "pi_3LvN68F3hofkH2gl0QnGeIRr_secret_EvBwnTEq98l7U1QMveWARSv4g",
+    "confirmation_method": "automatic",
+    "created": 1666365924,
+    "currency": "usd",
+    "customer": null,
+    "description": null,
+    "invoice": null,
+    "metadata": {
+        "merchant_transaction_id": "95fe67cb-3405-43dd-91bb-07cfe3b5dccf/122"
+    },
+    "on_behalf_of": null,
+    "payment_method": "pm_1LvN68F3hofkH2gloES5Yrjy",
+    "payment_method_options": {
+        "card": {
+            "installments": null,
+            "mandate_options": null,
+            "network": null,
+            "request_three_d_secure": "any"
+        }
+    },
+    "payment_method_types": [
+        "card"
+    ],
+    "processing": null,
+    "receipt_email": null,
+    "review": null,
+    "setup_future_usage": null,
+    "shipping": null,
+    "source": null,
+    "statement_descriptor": null,
+    "statement_descriptor_suffix": null,
+    "transfer_data": null,
+    "transfer_group": null
+}

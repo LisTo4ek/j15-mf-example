@@ -1,0 +1,66 @@
+{
+    "id": "pi_3M0449F3hofkH2gl02Fh6hJA",
+    "object": "payment_intent",
+    "amount": 6000,
+    "amount_capturable": 0,
+    "amount_details": {
+        "tip": {}
+    },
+    "amount_received": 0,
+    "application": null,
+    "application_fee_amount": null,
+    "automatic_payment_methods": null,
+    "canceled_at": null,
+    "cancellation_reason": null,
+    "capture_method": "manual",
+    "charges": {
+        "object": "list",
+        "data": [],
+        "has_more": false,
+        "total_count": 0,
+        "url": "/v1/charges?payment_intent=pi_3M0449F3hofkH2gl02Fh6hJA"
+    },
+    "client_secret": "pi_3M0449F3hofkH2gl02Fh6hJA_secret_*********************",
+    "confirmation_method": "automatic",
+    "created": 1667484405,
+    "currency": "usd",
+    "customer": null,
+    "description": null,
+    "invoice": null,
+    "last_payment_error": null,
+    "livemode": false,
+    "metadata": {
+        "merchant_transaction_id": "37e48c15-8509-4ae8-8ca3-44064f69e49a/151"
+    },
+    "next_action": {
+        "redirect_to_url": {
+            "return_url": "http://ps.bcl.local:8088/notification/stripe",
+            "url": "https://hooks.stripe.com/redirect/authenticate/src_1M044AF3hofkH2glpn3XgnZs?client_secret=src_client_secret_XHNd7bhFGZcXzGngrJcl80MJ&source_redirect_slug=test_YWNjdF8xR0ZvUjFGM2hvZmtIMmdsLF9Nalg4Ync3eWp6TGFsanM3b0lPODl6RFVxM3F2YnpK0100obtbXhuN"
+        },
+        "type": "redirect_to_url"
+    },
+    "on_behalf_of": null,
+    "payment_method": "pm_1M0449F3hofkH2gl1YzcROd6",
+    "payment_method_options": {
+        "card": {
+            "installments": null,
+            "mandate_options": null,
+            "network": null,
+            "request_three_d_secure": "any"
+        }
+    },
+    "payment_method_types": [
+        "card"
+    ],
+    "processing": null,
+    "receipt_email": null,
+    "review": null,
+    "setup_future_usage": null,
+    "shipping": null,
+    "source": null,
+    "statement_descriptor": null,
+    "statement_descriptor_suffix": null,
+    "status": "requires_action",
+    "transfer_data": null,
+    "transfer_group": null
+}

@@ -1,0 +1,105 @@
+{
+  "authentication": {
+    "3ds": {
+      "acsEci": "05",
+      "authenticationToken": "mHyn+7YFi1EUAREAAAAvNUe6Hv8=",
+      "transactionId": "AgEAAL232V2Ckkd4lkzLhZaSyDU="
+    },
+    "3ds2": {
+      "dsTransactionId": "bdb7d95d-8292-4778-964c-cb859692c835",
+      "protocolVersion": "2.1.0",
+      "transactionStatus": "Y"
+    },
+    "amount": 100.00,
+    "time": "2023-01-30T14:20:49.190Z",
+    "transactionId": "c67ee4a6-baec-4f7b-98b5-b876df4e374e",
+    "version": "3DS2"
+  },
+  "authorizationResponse": {
+    "posData": "1605S0100130",
+    "transactionIdentifier": "AmexTidTest"
+  },
+  "device": {
+    "browser": "MOZILLA",
+    "ipAddress": "127.0.0.1"
+  },
+  "gatewayEntryPoint": "WEB_SERVICES_API",
+  "merchant": "TEST3585675994",
+  "order": {
+    "amount": 100.00,
+    "authenticationStatus": "AUTHENTICATION_SUCCESSFUL",
+    "chargeback": {
+      "amount": 0,
+      "currency": "USD"
+    },
+    "creationTime": "2023-01-30T14:20:45.541Z",
+    "currency": "USD",
+    "id": "7932a050-ec23-4d7c-a491-e5e597500e8b",
+    "lastUpdatedTime": "2023-01-30T14:20:52.991Z",
+    "merchantAmount": 100.00,
+    "merchantCategoryCode": "4722",
+    "merchantCurrency": "USD",
+    "reference": "7932a050-ec23-4d7c-a491-e5e597500e8b",
+    "status": "AUTHORIZED",
+    "totalAuthorizedAmount": 100.00,
+    "totalCapturedAmount": 0.00,
+    "totalDisbursedAmount": 0.00,
+    "totalRefundedAmount": 0.00
+  },
+  "response": {
+    "acquirerCode": "000",
+    "acquirerMessage": "Approved ",
+    "cardSecurityCode": {
+      "acquirerCode": "N",
+      "gatewayCode": "NO_MATCH"
+    },
+    "gatewayCode": "APPROVED",
+    "gatewayRecommendation": "RESUBMIT_WITH_ALTERNATIVE_PAYMENT_DETAILS"
+  },
+  "result": "SUCCESS",
+  "risk": {
+    "response": {
+      "gatewayCode": "NOT_CHECKED",
+      "review": {
+        "decision": "NOT_REQUIRED"
+      }
+    }
+  },
+  "sourceOfFunds": {
+    "provided": {
+      "card": {
+        "brand": "AMEX",
+        "expiry": {
+          "month": "1",
+          "year": "39"
+        },
+        "fundingMethod": "CREDIT",
+        "number": "340353xxxxx0900",
+        "scheme": "AMEX",
+        "storedOnFile": "NOT_STORED"
+      }
+    },
+    "type": "CARD"
+  },
+  "timeOfLastUpdate": "2023-01-30T14:20:52.991Z",
+  "timeOfRecord": "2023-01-30T14:20:52.806Z",
+  "transaction": {
+    "acquirer": {
+      "batch": 1,
+      "id": "AMEXGWS",
+      "merchantId": "3585675994"
+    },
+    "amount": 100.00,
+    "authenticationStatus": "AUTHENTICATION_SUCCESSFUL",
+    "authorizationCode": "006438",
+    "currency": "USD",
+    "id": "fe0b2e8b-baf7-4baa-9294-c0bc7f30589d",
+    "receipt": "23013035",
+    "reference": "c67ee4a6-baec-4f7b-98b5-b876df4e374e",
+    "source": "TELEPHONE_ORDER",
+    "stan": "35",
+    "terminal": "00001",
+    "type": "AUTHORIZATION"
+  },
+  "version": "69"
+}

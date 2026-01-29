@@ -1,0 +1,52 @@
+{
+    "authentication": {
+        "acceptVersions": "3DS1,3DS2",
+        "channel": "PAYER_BROWSER",
+        "purpose": "PAYMENT_TRANSACTION",
+        "redirect": {
+            "html": "<script id=\"initiate-authentication-script\"></script>"
+        },
+        "version": "NONE"
+    },
+    "correlationId": "0ec33594-f257-42b9-bfd8-1fb58af75836",
+    "merchant": "TESTARC10543223",
+    "order": {
+        "authenticationStatus": "AUTHENTICATION_NOT_SUPPORTED",
+        "creationTime": "2023-01-30T14:06:50.880Z",
+        "currency": "USD",
+        "id": "3ae45a4c-2fb7-43f3-b52a-fc81d22eba2c",
+        "lastUpdatedTime": "2023-01-30T14:06:50.847Z",
+        "merchantCategoryCode": "4722",
+        "status": "AUTHENTICATION_UNSUCCESSFUL",
+        "totalAuthorizedAmount": 0,
+        "totalCapturedAmount": 0,
+        "totalRefundedAmount": 0
+    },
+    "response": {
+        "gatewayCode": "DECLINED",
+        "gatewayRecommendation": "PROCEED"
+    },
+    "result": "FAILURE",
+    "sourceOfFunds": {
+        "provided": {
+            "card": {
+                "brand": "CA",
+                "fundingMethod": "CREDIT",
+                "issuer": "AMERICAN EXPRESS US CONSUMER",
+                "number": "5111111xxxxx1118",
+                "scheme": "CA"
+            }
+        },
+        "type": "CARD"
+    },
+    "timeOfLastUpdate": "2023-01-30T14:06:50.847Z",
+    "timeOfRecord": "2023-01-30T14:06:50.880Z",
+    "transaction": {
+        "amount": 0,
+        "authenticationStatus": "AUTHENTICATION_NOT_SUPPORTED",
+        "currency": "GBP",
+        "id": "2967d8f6-dd5b-4885-928f-bf9cedc965ff",
+        "type": "AUTHENTICATION"
+    },
+    "version": "73"
+}

@@ -1,0 +1,85 @@
+{
+  "authorizationResponse": {
+    "posData": "1605S0100130",
+    "transactionIdentifier": "AmexTidTest"
+  },
+  "device": {
+    "browser": "MOZILLA",
+    "ipAddress": "127.0.0.1"
+  },
+  "gatewayEntryPoint": "WEB_SERVICES_API",
+  "merchant": "TEST3585675994",
+  "order": {
+    "amount": 100.00,
+    "chargeback": {
+      "amount": 0,
+      "currency": "USD"
+    },
+    "creationTime": "2023-01-30T14:20:45.541Z",
+    "currency": "USD",
+    "id": "7932a050-ec23-4d7c-a491-e5e597500e8b",
+    "lastUpdatedTime": "2023-01-30T14:27:05.762Z",
+    "merchantAmount": 100.00,
+    "merchantCategoryCode": "4722",
+    "merchantCurrency": "USD",
+    "reference": "7932a050-ec23-4d7c-a491-e5e597500e8b",
+    "status": "REFUNDED",
+    "totalAuthorizedAmount": 100.00,
+    "totalCapturedAmount": 100.00,
+    "totalDisbursedAmount": 0.00,
+    "totalRefundedAmount": 100.00
+  },
+  "response": {
+    "acquirerCode": "000",
+    "acquirerMessage": "Successful request",
+    "cardSecurityCode": {
+      "acquirerCode": "N",
+      "gatewayCode": "NO_MATCH"
+    },
+    "gatewayCode": "APPROVED"
+  },
+  "result": "SUCCESS",
+  "risk": {
+    "response": {
+      "gatewayCode": "NOT_CHECKED",
+      "review": {
+        "decision": "NOT_REQUIRED"
+      }
+    }
+  },
+  "sourceOfFunds": {
+    "provided": {
+      "card": {
+        "brand": "AMEX",
+        "expiry": {
+          "month": "1",
+          "year": "39"
+        },
+        "fundingMethod": "CREDIT",
+        "number": "340353xxxxx0900",
+        "scheme": "AMEX",
+        "storedOnFile": "NOT_STORED"
+      }
+    },
+    "type": "CARD"
+  },
+  "timeOfLastUpdate": "2023-01-30T14:27:05.762Z",
+  "timeOfRecord": "2023-01-30T14:27:05.731Z",
+  "transaction": {
+    "acquirer": {
+      "batch": 1,
+      "id": "AMEXGWS",
+      "merchantId": "3585675994"
+    },
+    "amount": 100.00,
+    "currency": "USD",
+    "id": "c975db99-7e37-495c-8278-7e2274942642",
+    "receipt": "23013037",
+    "reference": "6a03aa0b-e539-46bc-abe2-86bdfbc5e36a",
+    "source": "TELEPHONE_ORDER",
+    "stan": "37",
+    "terminal": "00001",
+    "type": "REFUND"
+  },
+  "version": "69"
+}

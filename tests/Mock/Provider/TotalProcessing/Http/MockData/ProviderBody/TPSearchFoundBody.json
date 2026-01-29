@@ -1,0 +1,46 @@
+{
+    "result": {
+        "code": "000.000.100",
+        "description": "successful request"
+    },
+    "buildNumber": "4b6a1facaefd762f777e4bc6cec378e019da999a@2022-11-08 10:02:33 +0000",
+    "timestamp": "2022-11-10 14:09:02+0000",
+    "ndc": "8ac7a4ca7e6591b4017e68b36c91098a_3f1cd94c3b1e487fb57d98094cb9ce4a",
+    "payments": [
+        {
+            "id": "8ac7a4a283c3f00f0183c7bc9830771e",
+            "paymentType": "PA",
+            "paymentBrand": "MASTER",
+            "amount": "60.00",
+            "currency": "EUR",
+            "descriptor": "9403.7877.8657 businessclassllc test - 3D",
+            "merchantTransactionId": "e21c9555-ff8b-4d9a-ac67-43050141d958/found",
+            "result": {
+                "code": "000.100.110",
+                "description": "Request successfully processed in 'Merchant in Integrator Test Mode'"
+            },
+            "card": {
+                "bin": "520000",
+                "last4Digits": "0023",
+                "holder": "Test Test",
+                "expiryMonth": "03",
+                "expiryYear": "2025"
+            },
+            "customer": {
+                "ip": "46.189.144.108"
+            },
+            "threeDSecure": {
+                "eci": "02",
+                "xid": "CAACCVVUlwCXUyhQNlSXAAAAAAA=",
+                "paRes": "pares"
+            },
+            "customParameters": {
+                "CTPE_DESCRIPTOR_TEMPLATE": ""
+            },
+            "risk": {
+                "score": "0"
+            },
+            "timestamp": "2022-10-11 15:50:14+0000"
+        }
+    ]
+}

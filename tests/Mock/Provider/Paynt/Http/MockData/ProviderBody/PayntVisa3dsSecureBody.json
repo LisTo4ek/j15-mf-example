@@ -1,0 +1,52 @@
+{
+    "id": "243356a2eb8e2d82383a817d0884a295",
+    "paymentType": "PA",
+    "paymentBrand": "VISA",
+    "merchantTransactionId": "c05a537c-e139-4040-a831-86e5df927c8b/105",
+    "result": {
+        "code": "000.200.000",
+        "description": "transaction pending"
+    },
+    "card": {
+        "bin": "401200",
+        "last4Digits": "1114",
+        "holder": "Test Test",
+        "expiryMonth": "03",
+        "expiryYear": "2025"
+    },
+    "customer": {
+        "ip": "46.189.144.108"
+    },
+    "redirect": {
+        "url": "https://test.ppipe.net/connectors/demo/simulator.link?ndcid=8ac7a4ca7e6591b4017e68b36c91098a_c57515fa3b9943ca97d0f3e5557f8efb",
+        "parameters": [
+            {
+                "name": "MD",
+                "value": "8ac7a49f83d5eca90183dde1fdb73eaf"
+            },
+            {
+                "name": "REMOTEADDRESS",
+                "value": "10.71.36.31"
+            },
+            {
+                "name": "connector",
+                "value": "THREEDSECURE"
+            },
+            {
+                "name": "PaReq",
+                "value": "IT8ubu+5z4YupUCOEHKsbiPep8UzIAcPKJEjpwGlzD8#NDAxMjAwMTAzNzQ2MTExNCM2MC4wMCBFVVIj"
+            },
+            {
+                "name": "TermUrl",
+                "value": "https://test.ppipe.net/connectors/asyncresponse_simulator;jsessionid=AF591FBF94C7346EF7D91F436FD99D81.uat01-vm-con04?asyncsource=THREEDSECURE&ndcid=8ac7a4ca7e6591b4017e68b36c91098a_c57515fa3b9943ca97d0f3e5557f8efb"
+            }
+        ]
+    },
+    "risk": {
+        "score": "100"
+    },
+    "threeDSecure": null,
+    "buildNumber": "f5a5bb660933110a9ec9975cb7c9caead40c1e54@2022-10-10 08:12:19 +0000",
+    "timestamp": "2022-10-15 23:01:58+0000",
+    "ndc": "8ac7a4ca7e6591b4017e68b36c91098a_c57515fa3b9943ca97d0f3e5557f8efb"
+}
